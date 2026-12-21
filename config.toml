@@ -1,0 +1,4 @@
+api = "https://pesde.taild5f555.ts.net"
+git_allowed = true
+other_registries_allowed = ["https://github.com/pesde-pkg/index"]
+wally_allowed = ["https://github.com/UpliftGames/wally-index"]
