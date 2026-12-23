@@ -1,0 +1,13 @@
+["1.0.0 roblox"]
+published_at = "2026-12-23T04:38:35.667206882Z"
+description = "Luau compiler written in Luau"
+authors = ["MontereyLars"]
+repository = "https://github.com/chaotic-console-4f6f/torquetum"
+
+["1.0.0 roblox".target]
+environment = "roblox"
+lib = "src/init.luau"
+build_files = ["src"]
+
+["1.0.0 roblox".engines]
+pesde = "^0.7.0"
