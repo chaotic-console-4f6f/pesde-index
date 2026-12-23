@@ -11,3 +11,17 @@ build_files = ["src"]
 
 ["1.0.0 roblox".engines]
 pesde = "^0.7.0"
+
+["1.0.0 roblox_server"]
+published_at = "2026-12-23T19:22:08.59884907Z"
+description = "Luau compiler written in Luau"
+authors = ["MontereyLars"]
+repository = "https://github.com/chaotic-console-4f6f/torquetum"
+
+["1.0.0 roblox_server".target]
+environment = "roblox_server"
+lib = "src/init.luau"
+build_files = ["src"]
+
+["1.0.0 roblox_server".engines]
+pesde = "^0.7.0"
